@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="sQHPOvwXTEGY44dbrezeIw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.in/s" CVScreenId="0266d211-6449-4475-a5a7-2863f4e13edb" CvElementArea="1042, 338, 336, 64" CvType="InputBox" DesignTimeRectangle="1260, 340, 119, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='button' tag='A' aaname='Next' /&gt;" Guid="b1e9f331-a7c4-4156-97f5-deabe8bea581" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Amazon.in : Samsung' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="830f1379ce8ae387c387649c61aca08c.png" xmlns="">0i1CCsNVlGUO7mewhwcXYYA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="M5-EZjS_P0aZpefiSTWJNw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.in/s" CVScreenId="82256dfe-1fb9-4516-9dea-e5ca20eccd0a" CvElementArea="1331, 633, 22, 26" CvTextArea="1290, 636, 40, 16" CvTextArgument="Next" CvType="ArrowButton" DesignTimeRectangle="1260, 616, 119, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Go to next page, page 2' aria-role='button' tag='A' /&gt;" Guid="775d8bd0-9bd8-4770-8747-a8773878021b" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Amazon.in : Samsung' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="82256dfe-1fb9-4516-9dea-e5ca20eccd0a" CvElementArea="1331, 633, 22, 26" CvType="ArrowButton" DesignTimeRectangle="1337, 639, 10, 15" ElementType="Icon" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;span&amp;gt;ul&amp;gt;li&amp;gt;span&amp;gt;a&amp;gt;svg' parentid='search' tag='svg' /&gt;" Guid="dca29169-7d7f-40a5-9a7d-798c4df3b3ca" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="200cdc7409ff29408bb3f356eada0618.png" xmlns="">0udDthLNVL0W35gz65PK9nA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

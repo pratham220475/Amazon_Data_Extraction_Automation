@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Next",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5BNoLm4KIkmFdzibXbHq6g",
+  "Reference": "uY_emQmsEEWPRbij-efMAw/5BNoLm4KIkmFdzibXbHq6g",
+  "ParentRef": "uY_emQmsEEWPRbij-efMAw/KqZzj7YMxkis2kq4KWEsyQ",
+  "Created": "2026-02-10T05:50:52.0211312Z",
+  "Updated": "2026-02-10T05:50:52.0211312Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="2y1bixPgnU-uOq8VmI5luQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.in/s" DesignTimeRectangle="339, 340, 1561, 60" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='pagination' aria-role='navigation' /&gt;" Guid="ec644ef7-20db-4b85-86e6-90a87760ab2d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Amazon.in : Samsung' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="7de43356f756bc84336d11c736d88b87.png" xmlns="">0jux8KLIK_EKx6J_DXAXgnA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">None</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

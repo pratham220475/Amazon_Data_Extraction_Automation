@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="K7YCBuhiaUi3uGnBKLCbfw" Reference="uY_emQmsEEWPRbij-efMAw/9kVG9pVYNUCCW3o6PqJIpw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="amazon.in/s" CVScreenId="1c7e4cec-f97a-4754-bc89-4dc179779591" CvElementArea="1331, 784, 21, 26" CvTextArea="1290, 787, 40, 16" CvTextArgument="Next" CvType="ArrowButton" DesignTimeRectangle="1260, 761, 119, 60" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Go to next page, page 2' aria-role='button' tag='A' /&gt;" Guid="5b5da8ee-88e0-497b-9c25-9caefd8436af" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Amazon.in : Samsung' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.PointOffset>
+        <PointOffset X="-3" Y="2" />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="12eb931c5385834ecdb094b559f88265.png" xmlns="">0f1sy84Z0mkiVeIijvcqKZQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
